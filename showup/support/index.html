@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShowUp Support</title>
+  <meta name="description" content="Help with ShowUp, the office attendance tracker: automatic tracking, targets, jobs, reports and contact details.">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="../">ShowUp</a>
+    <nav>
+      <a href="./" aria-current="page">Support</a>
+      <a href="../privacy/">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>ShowUp Support</h1>
+    <p class="lede">Answers to common questions. Still stuck? Email us and we’ll help.</p>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>Email <a href="mailto:SUPPORT_EMAIL">SUPPORT_EMAIL</a>. Tell us your phone model and what you expected to happen, and we’ll usually reply within a few days.</p>
+    </div>
+
+    <h2>Automatic tracking</h2>
+
+    <details>
+      <summary>Automatic tracking isn’t recording my visits</summary>
+      <ul>
+        <li>In ShowUp, open <strong>Settings → Tracking</strong>. It should say <strong>“Automatic tracking is on”</strong>.</li>
+        <li><strong>iPhone:</strong> in the Settings app, go to <strong>ShowUp → Location</strong>, choose <strong>Always</strong> and make sure <strong>Precise Location</strong> is on.</li>
+        <li><strong>Android:</strong> set location access to <strong>Allow all the time</strong>. On some phones (for example Samsung or Xiaomi), also exclude ShowUp from battery optimisation, or arrivals may be held back.</li>
+        <li>Check the office pin is on the building’s entrance and the radius covers it. 100–200 m suits most buildings; use a larger radius for a big campus.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>A short visit didn’t count</summary>
+      <p>Automatic visits count only after you’ve stayed for 30 minutes, so driving or walking past the office isn’t logged. You can change this in <strong>Settings → Tracking → Count a visit after</strong> (5 to 120 minutes).</p>
+    </details>
+
+    <details>
+      <summary>Why does ShowUp need “Always” location access?</summary>
+      <p>So your phone can tell ShowUp when you arrive at or leave the office while the app is closed. ShowUp only receives those boundary crossings and saves their times. It never tracks your position or keeps a history of places. If you prefer, choose manual tracking and check in yourself. See the <a href="../privacy/">privacy policy</a>.</p>
+    </details>
+
+    <details>
+      <summary>A day in History has an orange dot</summary>
+      <p>The dot means ShowUp didn’t see you leave, so it closed the visit itself. Tap the day and check the departure time, then correct it if needed.</p>
+    </details>
+
+    <details>
+      <summary>Will it drain my battery?</summary>
+      <p>No. ShowUp doesn’t use GPS continuously. It asks the phone to watch the office boundary, which the phone does with the same low-power methods it uses for location-based reminders.</p>
+    </details>
+
+    <h2>Targets and days</h2>
+
+    <details>
+      <summary>When does a day count as an office day?</summary>
+      <p>When your time in the office that day reaches the minimum, 4 hours by default. Change it in <strong>Settings → Targets → A day counts after</strong>. Time at any of a job’s offices adds up.</p>
+    </details>
+
+    <details>
+      <summary>How do I mark leave or a holiday?</summary>
+      <p>In <strong>History</strong>, tap the day and set <strong>Day type</strong> to Leave or Holiday. Those days are removed from your workdays, so your targets adjust.</p>
+    </details>
+
+    <details>
+      <summary>Public holidays are wrong, or I work on one</summary>
+      <p>ShowUp picks the holiday region from your office’s location. Change it under <strong>Public holidays → Region</strong> in Settings. To count a public holiday as a normal workday, tap it in History and choose <strong>Normal</strong>.</p>
+    </details>
+
+    <h2>More than one job</h2>
+
+    <details>
+      <summary>I work two jobs. Can ShowUp track them separately?</summary>
+      <p>Yes. In <strong>Settings</strong>, tap <strong>Add another job</strong>. Each job gets its own offices, targets, leave and holidays, and is counted separately. Switch between jobs with the chips at the top of Today, Progress and History. One job with several offices is still one job: add the offices to that job instead.</p>
+    </details>
+
+    <h2>Reports and your data</h2>
+
+    <details>
+      <summary>How do I export a report?</summary>
+      <p>In <strong>Settings → Reports</strong>, choose Month, Quarter or Year, pick the period, then tap <strong>PDF report</strong> or <strong>CSV</strong>. With several jobs, choose the job first. <strong>Export all raw entries</strong> gives a full backup of every visit.</p>
+    </details>
+
+    <details>
+      <summary>How long is my data kept?</summary>
+      <p>The last 12 months, which is everything the reports cover. Older entries are deleted automatically, so export a report first if you need to keep it longer.</p>
+    </details>
+
+    <details>
+      <summary>I’m moving to a new phone</summary>
+      <p>Your data lives only on your phone. If you set up the new phone from a backup of the old one, ShowUp’s data usually comes with it. Otherwise, export your reports before switching.</p>
+    </details>
+
+    <details>
+      <summary>How do I delete my data?</summary>
+      <p>Delete entries from a day in History, or delete a whole job in Settings. Deleting the app deletes all of its data. We never receive your data, so there’s nothing stored with us.</p>
+    </details>
+  </main>
+
+  <footer class="site">
+    © 2026 WJ Mobile Apps · <a href="../privacy/">Privacy policy</a>
+  </footer>
+</body>
+</html>
